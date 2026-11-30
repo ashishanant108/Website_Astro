@@ -11,8 +11,7 @@ const sessReg = site.registration.shakti.path + '?src=Website-Events';
 const recurring = site.schedule.map((s) => ({ key: s.key, when: "Every " + s.days, time: s.time, show: s.show }));
 // Built-in fallback (used when no CSV feed is configured). ISO date drives auto-hide.
 const workshops = [
-  { title: "Nadi Shodhana — The Healing Breath", date: "2026-11-29", when: "29 Nov 2026", time: "7:00 PM IST" },
-  { title: "Nadi Shodhana — The Healing Breath", date: "2026-12-27", when: "27 Dec 2026", time: "7:00 PM IST" }
+  { title: "Nadi Shodhana — The Healing Breath", date: "2027-01-31", when: "31 Jan 2027", time: "7:00 PM IST" }
 ];
 
 const eventsUrl = site.eventsCsvUrl || "";
